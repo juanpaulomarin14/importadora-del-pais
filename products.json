@@ -1,0 +1,569 @@
+[
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-001",
+    "name": "Refrigeradora LG Side by Side 509L No Frost Black",
+    "brand": "LG",
+    "specs": "Capacidad de 509 Litros (24 pies). Sistema Multi Air Flow y enfriamiento No Frost. Cuenta con motor Smart Inverter Compressor con 10 años de garantía y eficiencia energética Clase A. Equipado con Panel LED Táctil externo, iluminación LED superior suave, bandejas de vidrio templado de alta resistencia y acabado elegante en acero negro. Dimensiones: 64.3cm x 178.6cm x 91cm.",
+    "price": 10999.0,
+    "img": "CEL-001.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-002",
+    "name": "Refrigerador Hitech de 260 L Inverter",
+    "brand": "Hitech",
+    "specs": "Capacidad total de 260 litros ideal para familias medianas. Cuenta con tecnología Inverter para un ahorro energético significativo y un funcionamiento más silencioso, además de sistema No Frost que evita la formación de escarcha. Incluye control de temperatura independiente, flujo de aire múltiple para preservar la frescura y recubrimiento antibacterial en el compartimento interior. Equipado con patas ajustables para facilitar su nivelación. Dimensiones: Altura 166 cm, Ancho 54.5 cm, Largo 61 cm. Peso: 68 kg.",
+    "price": 3900.0,
+    "img": "CEL-002.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-003",
+    "name": "Refrigerador Hitech de 490 Litros",
+    "brand": "Hitech",
+    "specs": "Capacidad de 490 Litros, modelo Inverter de dos puertas en color Inox (Modelo: RHTSBS490NF). Cuenta con sistema de enfriamiento de Hielo Seco, eficiencia energética Clase A y compresor con gas ecológico R600A. Incluye compartimento amplio para frutas y verduras con control de humedad y cajones organizadores tanto en el conservador como en el freezer. Ofrece una garantía del fabricante de 2 años y 5 años de garantía en el compresor.",
+    "price": 7209.0,
+    "img": "CEL-003.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-004",
+    "name": "Refrigerador ERQR32E5HUS Electrolux 2 puertas - inox - frío seco 315 Lts",
+    "brand": "Electrolux",
+    "specs": "Capacidad de 315 Litros con diseño de 2 puertas y acabado en color inox. Cuenta con sistema de enfriamiento de frío seco (No Frost). Incluye un panel digital táctil externo en la puerta superior para controlar las funciones de refrigeración de manera cómoda.",
+    "price": 4800.0,
+    "img": "CEL-004.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-005",
+    "name": "Refrigerador Top Freezer 375L Door Cooling+",
+    "brand": "LG",
+    "specs": "Capacidad de 375 Litros con diseño de congelador superior (Top Freezer). Cuenta con tecnología Door Cooling+ para un enfriamiento más rápido y uniforme en todo el compartimento. Incluye un panel táctil digital externo integrado en la puerta del congelador para un control cómodo de las funciones y un elegante acabado en color negro.",
+    "price": 5900.0,
+    "img": "CEL-005.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-006",
+    "name": "Frigorífico Inverter Electrolux Frost Free 488L Fresh & Flex Color Inverso Aspecto Inox (IB55S)",
+    "brand": "Electrolux",
+    "specs": "Capacidad de 488 Litros con diseño inverso (freezer abajo) y acabado elegante en Inox Look. Cuenta con tecnología AutoSense que utiliza Inteligencia Artificial para reconocer tus rutinas y controlar la temperatura automáticamente, prolongando la vida de los alimentos. Incluye el Cajón Fresh & Flex con temperatura ajustable para carnes, bebidas o verduras, el cajón HortiNatura para frutas, y el sistema TasteGuard que elimina malos olores rápidamente. Equipado con motor de tecnología Inverter que ahorra hasta un 42% de energía, sistema de hielo IceMax y estantes retráctiles FastAdapt con 80 configuraciones internas.",
+    "price": 9499.0,
+    "img": "CEL-006.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-007",
+    "name": "Refrigerador Top Freezer 334L Silver Hielo seco Hometech (Modelo: HT2-45D)",
+    "brand": "Hometech",
+    "specs": "Refrigerador de doble puerta con capacidad total de 334 litros y diseño elegante en color Silver (hielo seco). Cuenta con freezer en la parte superior y refrigerador en la inferior, incorporando un dispensador de agua frontal de acceso práctico en la puerta para mayor eficiencia energética. Ofrece una distribución interna optimizada para organizar alimentos frescos y congelados en cocinas contemporáneas. Dimensiones: 170 cm de alto, 60 cm de ancho y 65.5 cm de profundidad.",
+    "price": 3200.0,
+    "img": "CEL-007.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-008",
+    "name": "Refrigerador General Electric 400lts RGP400fgru Inox c/Dispensador",
+    "brand": "General Electric",
+    "specs": "Heladera No Frost con freezer integrada y capacidad de 400 litros, acabada en acero inoxidable. Equipada con dispenser de agua externo, iluminación LED y estantes de cristal templado. Su organización interior incluye cajón especial para delicados, cajones para frutas y verduras, y fabricadora de hielo manual Ice Twist. Cuenta con un peso de 52 kg. Dimensiones: 176 cm de alto, 67.9 cm de ancho y 79.3 cm de profundidad.",
+    "price": 6800.0,
+    "img": "CEL-008.png"
+  },
+  {
+    "sheet": "Heladeras",
+    "code": "CEL-009",
+    "name": "Refrigerador Hitech de 490 Litros",
+    "brand": "Hitech",
+    "specs": "Cervecera multipropósito de 96 litros de capacidad con acabado en color negro mate y funcionamiento silencioso. Ofrece un rango de temperatura regulable de -5°C a 18°C mediante panel digital touch frontal con bloqueo de seguridad, iluminación interior LED y ventilador interno para distribución uniforme del aire frío. Incluye estantes removibles y ajustables con capacidad para hasta 105 latas de 350 ml, 62 latas de 473 ml, 58 latas de 355 ml, 30 botellas de 600 ml o 5 barriles de 5 litros. Utiliza gas refrigerante R-600a (27g) a 230V/50Hz. Dimensiones: 84.2 x 48.5 x 46.5 cm, con un peso de 31.6 kg.",
+    "price": 4699.0,
+    "img": "CEL-009.png"
+  },
+  {
+    "sheet": "Freezers",
+    "code": "FRE-001",
+    "name": "Freezer Horizontal de 160 Litros Hitech (Modelo: FHT160)",
+    "brand": "Hitech",
+    "specs": "Capacidad de 160 Litros con doble función convertible (funciona como refrigerador o congelador). Cuenta con termostato ajustable, grado ecológico con uso de gas R410A y cerradura de seguridad con llave en la manija. Incluye iluminación LED integrada en la puerta, canasta de almacenamiento extraíble y bisagra de contrapeso que permite mantener la puerta abierta en ángulos de 45° y 75° para mayor comodidad. Interior blanco de fácil limpieza. Dimensiones: Alto 85 cm, Ancho 75 cm, Profundidad 63 cm.",
+    "price": 2400.0,
+    "img": "FRE-001.png"
+  },
+  {
+    "sheet": "Freezers",
+    "code": "FRE-002",
+    "name": "Freezer Horizontal Electrolux de 200 Litros - 1 puerta",
+    "brand": "Electrolux",
+    "specs": "Capacidad neta total de 200 Litros con diseño de 1 puerta con cerradura incluida. Cuenta con Función Dual Ajustable (cambia fácilmente entre modo congelador y refrigerador) y Turbo Freezer Automático para un enfriamiento acelerado de alta potencia que se apaga tras 12 horas. Sistema de enfriamiento de frío húmedo con rango de temperatura hasta -18°C y material interno de aluminio. Equipado con movilidad 360° (4 ruedas giratorias), manija ergonómica, indicador de temperatura analógico, iluminación LED blanca y un cesto alambrado deslizable. Utiliza gas refrigerante ecológico R600a. Dimensiones: 846 mm de alto, 910 mm de ancho y 555 mm de profundidad. Peso neto: 32 kg.",
+    "price": 2300.0,
+    "img": "FRE-002.png"
+  },
+  {
+    "sheet": "Freezers",
+    "code": "FRE-003",
+    "name": "Freezer Electrolux de 314 litros, 1 tapa ,color blanco modelo HI330",
+    "brand": "Electrolux",
+    "specs": "Capacidad de 314 litros con diseño horizontal de 1 tapa en color blanco. Cuenta con Doble función (funciona como Conservador y Congelador), clasificación de eficiencia energética Clase A y tecnología de baja formación de hielo. Incluye un sistema de bloqueo de seguridad para resguardar el contenido.",
+    "price": 5.1,
+    "img": "FRE-003.png"
+  },
+  {
+    "sheet": "Freezers",
+    "code": "FRE-004",
+    "name": "Freezer Horizontal Hitech de 330 Litros (Modelo: FHT-330)",
+    "brand": "Hitech",
+    "specs": "Gran capacidad de 330 Litros con doble función convertible (funciona como refrigerador o congelador gracias a su termostato ajustable). Cuenta con cerradura de seguridad con llave, bisagra de contrapeso con puerta auto-sostenible en múltiples posiciones, y puerta interna deslizante de vidrio que ayuda a conservar la temperatura al abrir la tapa. Incluye canasta de almacenamiento extraíble, funcionamiento silencioso, consumo energético moderado e interior blanco que facilita la limpieza y visualización. Dimensiones: Altura 85 cm, Ancho 110 cm, Profundidad 64 cm. Peso: 55 kg.",
+    "price": 5200.0,
+    "img": "FRE-004.png"
+  },
+  {
+    "sheet": "Freezers",
+    "code": "FRE-005",
+    "name": "Freezer Horizontal Inverter 400L (Modelo: HI440)",
+    "brand": "Electrolux",
+    "specs": "Gran capacidad de 400 litros con avanzada tecnología Inverter que optimiza el consumo, mantiene una temperatura estable y genera un ahorro energético a largo plazo. Cuenta con control electrónico de temperatura para una regulación precisa, puerta balanceada y cerradura de seguridad integrada. Incluye canastillos internos removibles para organizar los productos y un elegante acabado en color blanco de alta durabilidad. Apto para uso doméstico y comercial. Dimensiones: Altura 91 cm, Ancho 133 cm, Largo 74 cm. Peso aproximado: 62 kg.",
+    "price": 5500.0,
+    "img": "FRE-005.png"
+  },
+  {
+    "sheet": "Freezers",
+    "code": "FRE-006",
+    "name": "Freezer Consul horizontal 536Lts blanco Inverter - 2 puertas (Modelo: CHB53MBDWX)",
+    "brand": "Consul",
+    "specs": "Gran capacidad total de 536 Litros con diseño horizontal de 2 puertas, ideal para optimizar el acceso sin perder frío en todo el compartimento. Cuenta con tecnología Inverter para una máxima eficiencia energética y funcionamiento silencioso, sistema de enfriamiento de frío convencional, función de congelamiento rápido y un indicador digital de temperatura para un control preciso. Su rango de congelación profunda alcanza hasta los -22°C. Está construido con material interno metálico de alta durabilidad y resistencia a la corrosión, acabado exterior en color blanco y no incluye llave de seguridad.",
+    "price": 5800.0,
+    "img": "FRE-006.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-001",
+    "name": "Aire Acondicionado Split Tosot 9.000 BTU Frío/Calor",
+    "brand": "Tosot",
+    "specs": "Sistema de climatización Split de 9.000 BTU con función Frío/Calor para todo el año, desarrollado por GREE Electric Appliances Inc. Cuenta con tecnología On/Off de alto rendimiento que alcanza la temperatura deseada con rapidez optimizando el consumo, y un funcionamiento silencioso. Ofrece versatilidad mediante sus modos Cool, Dry (deshumidificador), Fan (ventilación) y Sleep (ajuste automático nocturno). Incluye un filtro de alta densidad lavable diseñado para atrapar polvo, polen y partículas, mejorando la pureza del aire. Diseño moderno, limpio y minimalista con estructura robusta.",
+    "price": 2700.0,
+    "img": "AAC-001.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-002",
+    "name": "Aire Acondicionado Tipo Split ON/OFF Marca GREE 9.000 Btu/h-50hz modelo BORA",
+    "brand": "Gree",
+    "specs": "Sistema de climatización tipo Split de 9.000 BTU con tecnología On/Off de diseño compacto y fácil mantenimiento. Cuenta con un consumo eficiente de alto rendimiento térmico, reinicio automático tras cortes de energía y función X-FAN que elimina la humedad interna para evitar malos olores al apagarse. Incluye modo Sleep para ajustar la temperatura en el descanso nocturno, una pantalla LED frontal indicadora de estado, flujo de aire automático para una distribución uniforme y un filtro lavable de fácil limpieza.",
+    "price": 3300.0,
+    "img": "AAC-002.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-003",
+    "name": "Aire Acondicionado Iffalcon inverter 12000 BTU FAC-12CHAI",
+    "brand": "TCL",
+    "specs": "Sistema de climatización tipo Split Inverter de 12.000 BTU con función Frío/Calor, ideal para cubrir un área recomendada de 15 a 25 m². Cuenta con la innovadora pintura Titan Gold que minimiza la retención de agua y evita la corrosión para una durabilidad excepcional, además de funciones integradas de autolimpieza y esterilización para un aire más saludable. Ofrece una capacidad de deshumidificación de 2.0 litros por hora y utiliza gas refrigerante ecológico R410A. Su funcionamiento es silencioso, con una potencia sonora de 39 dB(A) en la unidad interior. Dimensiones de la unidad interior: 850 x 320 x 275 mm.",
+    "price": 4500.0,
+    "img": "AAC-003.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-004",
+    "name": "Aire Acondicionado Split Tosot 12.000 BTU Frío/Calor",
+    "brand": "Tosot",
+    "specs": "Sistema de climatización tipo Split de 12.000 BTU con función Frío/Calor, desarrollado por GREE Electric Appliances Inc. Cuenta con tecnología On/Off de alto rendimiento que logra alcanzar la temperatura deseada de manera rápida, optimizando el consumo de energía eléctrica con un funcionamiento silencioso. Dispone de múltiples modos de operación: Cool, Dry (deshumidificador), Fan (ventilación) y Sleep (ajuste de temperatura automático para la noche). Incorpora un filtro de alta densidad lavable para la retención de polvo, polen y partículas. Su estética es moderna, minimalista y de construcción robusta.",
+    "price": 4750.0,
+    "img": "AAC-004.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-005",
+    "name": "Aire Acondicionado LG Split 18000 BTU S4NH18TZAAA",
+    "brand": "LG",
+    "specs": "Sistema de climatización tipo Split con capacidad comercial de 18.000 BTU y tecnología convencional, diseñado para ofrecer un enfriamiento más rápido con ahorro de energía. Cuenta con un micro filtro integrado que captura y elimina micropartículas de polvo, asegurando un aire más limpio, y un funcionamiento silencioso. Diseño elegante en color blanco. Dimensiones de la unidad interior: 91 x 29.2 x 20.5 cm; dimensiones de la unidad exterior: 85.3 x 34.9 x 60.2 cm.",
+    "price": 5400.0,
+    "img": "AAC-005.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-006",
+    "name": "Aire Acondicionado 18000Btu Split On/Off Iffalcon (Modelo: FAC-18CHA)",
+    "brand": "TCL",
+    "specs": "Sistema de climatización de tipo Split On/Off con una capacidad de 18.000 BTU y función Frío/Calor. Está diseñado para cubrir un área recomendada de 25 a 35 m² (\\pm10%) y utiliza gas refrigerante ecológico R600A. El equipo consta de dos unidades con las siguientes dimensiones: el split interno mide 88 x 28 x 21 cm, mientras que el compresor exterior mide 76 x 55.2 x 23.2 cm.",
+    "price": 5900.0,
+    "img": "AAC-006.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-007",
+    "name": "Aire Acondicionado 24000Btu Split On/Off Iffalcon (Modelo: FAC-24CHA)",
+    "brand": "TCL",
+    "specs": "Aire acondicionado tipo Split frío/calor de 24.000 BTU, ideal para áreas de 25 a 45 m². Ofrece un sistema de enfriamiento rápido que reduce la temperatura de salida en solo 30 segundos, junto con tecnología de refrigeración de caja de control para operar eficientemente incluso a altas temperaturas de hasta 60 °C. Incorpora pintura recubierta Titan Gold patentada por TCL que previene la corrosión al no retener condensación, además de funciones de autolimpieza y esterilización. Utiliza gas refrigerante ecológico R600A. Medidas de la unidad interna: 102 x 32 x 22 cm; unidad externa/compresor: 90.2 x 65 x 25.6 cm.",
+    "price": 6099.0,
+    "img": "AAC-007.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-008",
+    "name": "Aire Acondicionado LG 24000Btu Frio/Calor (Modelo: S4NH18TZAAA)",
+    "brand": "LG",
+    "specs": "Aire acondicionado tipo Split frío/calor de 24.000 BTU, en color blanco, diseñado con un ventilador inclinado exclusivo para un funcionamiento silencioso (45-52 dB interior / 58 dB exterior) y enfriamiento de alta velocidad. Cuenta con funciones avanzadas como diagnóstico inteligente, oscilación automática, limpieza automática, reinicio automático, modo sueño, temporizador y pantalla con encendido/apagado. Construido con evaporador y condensador de tubo de cobre, utiliza gas refrigerante R410A (precarga de 1.44 kg) e incluye tuberías de líquido (1/4\") y gas (5/8\"). Su conexión eléctrica es de 1P, 220V-240V/50Hz con un consumo nominal de 2.045 W en enfriamiento y 1.893 W en calefacción. Medidas de la unidad interior: 101 x 31.5 x 22 cm; unidad exterior: 92 x 38 x 69.9 cm.",
+    "price": 7999.0,
+    "img": "AAC-008.png"
+  },
+  {
+    "sheet": "Aire Acondicionado",
+    "code": "AAC-009",
+    "name": "Aire Acondicionado 24000Btu Split On/Off Iffalcon (Modelo: FAC-24CHA)",
+    "brand": "TCL",
+    "specs": "Aire acondicionado tipo Split frío/calor de 24.000 BTU, apto para áreas recomendadas de 25 a 45 m². Cuenta con enfriamiento rápido capaz de bajar la temperatura de salida de 27 °C a 18 °C en 30 segundos, además de tecnología de enfriamiento en la caja de control que permite un funcionamiento continuo incluso con temperaturas exteriores de hasta 60 °C. Posee recubrimiento anticorrosivo Titan Gold patentado por TCL, junto con funciones de autolimpieza y esterilización. Utiliza gas refrigerante ecológico R600A. Medidas de la unidad interna (Split): 102 x 32 x 22 cm; unidad externa (compresor): 90.2 x 65 x 25.6 cm.",
+    "price": 6799.0,
+    "img": "AAC-009.png"
+  },
+  {
+    "sheet": "Horno",
+    "code": "HOR-001",
+    "name": "Horno a Gas OE8GL - 80lts Electrolux",
+    "brand": "Electrolux",
+    "specs": "Horno de empotrar con funcionamiento a gas y una amplia capacidad de 80 litros. Cuenta con un diseño moderno y elegante con acabado en color negro y panel frontal con perillas mecánicas para el control de funciones y temperatura. Dispone de una puerta con amplio visor de vidrio templado e iluminación interna para un monitoreo cómodo de las cocciones.",
+    "price": 5400.0,
+    "img": "HOR-001.png"
+  },
+  {
+    "sheet": "Horno",
+    "code": "HOR-002",
+    "name": "Horno de empotrar eléctrico Negro 70 litros Hitech (Modelo: HRN70-HTBIO-70EE)",
+    "brand": "Hitech",
+    "specs": "Horno eléctrico empotrable con diseño italiano y capacidad de 70 litros, que incluye tres niveles de altura para la parrilla. Cuenta con una potencia de 2.000W (2.0 kW) con eficiencia energética, control mecánico y un rango de temperatura ajustable de 50°C a 250°C. Ofrece 6 funciones de cocina, temporizador, encendido eléctrico, luz interior LED, asador giratorio y grill de forma cuadrada. Su diseño destaca por una puerta de vidrio con 4 capas para mayor seguridad, un acabado en color negro espejado con bordes de acero inoxidable, un cuerpo interno de fácil limpieza con bandeja esmaltada, y una ventiladora integrada para optimizar la cocción. Cuenta con una garantía del fabricante de 2 años. Dimensiones: 59.5 x 57.5 x 59.5 cm.",
+    "price": 4900.0,
+    "img": "HOR-002.png"
+  },
+  {
+    "sheet": "Horno",
+    "code": "HOR-003",
+    "name": "Horno + Freidora de Aire",
+    "brand": "Brugmann",
+    "specs": "Electrodoméstico multifuncional con gran capacidad de 25 litros y tecnología de flujo de aire de 360°. Está equipado con panel frontal de pantalla táctil digital, temporizador digital de 9 horas, luz interior y un amplio rango de temperatura de 30°C a 230°C. Incorpora 6 funciones integradas: Rostizar, Freidora de aire (Air Fryer), Convección, Asar, Tostar y Hornear. El voltaje de operación es de 220-240V a una frecuencia de 50/60Hz. Incluye un juego completo de accesorios: bandeja para hornear antiadherente, canasta de freír cromada, rejilla de alambre cromado, asador giratorio para rostizados con su manija y manija para la bandeja. Dimensiones del embalaje: 48 cm de longitud, 45.68 cm de ancho y 44.5 cm de altura.",
+    "price": 1599.0,
+    "img": "HOR-003.png"
+  },
+  {
+    "sheet": "Horno",
+    "code": "HOR-004",
+    "name": "Horno eléctrico de empotrar MAX GUSTO 70L Inox 26528-57949",
+    "brand": "Fischer",
+    "specs": "Horno eléctrico empotrable con diseño en acabado inoxidable (Inox) y una capacidad de 70 litros. Cuenta con un sistema de control mecánico compuesto por perillas frontales para gestionar sus funciones. En el apartado técnico, opera con una tensión de 220V, una potencia de 2400W, corriente de 10,90A y tiene un consumo eficiente de 0,78 kWh. Incluye iluminación interna mediante una lámpara de 25W. Sus dimensiones externas son de 61 x 59.5 x 61.5 cm, mientras que su espacio interno útil mide 36.5 x 45 x 45 cm.",
+    "price": 5599.0,
+    "img": "HOR-004.png"
+  },
+  {
+    "sheet": "Horno",
+    "code": "HOR-005",
+    "name": "Horno Freidora Eléctrico 22 litros Nappo (Modelo: NEH-095)",
+    "brand": "Nappo",
+    "specs": "Electrodoméstico multifuncional 6 en 1 con capacidad de 22 litros y una potencia de 1500W. Combina las funciones de Freidora de aire (sin aceite), Horno eléctrico (asado y horneado por convección), Grill (tostar de manera simple o por convección) y Rostizar. Cuenta con un termostato ajustable hasta 230°C, temporizador de 60 minutos con timbre de aviso, lámpara interna y switch de seguridad en la puerta. Está fabricado con 6 elementos calefactores de acero inoxidable, carcasa negra con panel frontal de acero inoxidable y acabado en color gris. Opera con una alimentación de 220V - 50/60Hz. Incluye rejilla Airfryer, bandeja para hornear de acero esmaltado, rejilla para hornear de acero cromado, tenedor rostizador con su asa y bandeja para migas. Medidas: 40 x 36 x 39 cm.",
+    "price": 1900.0,
+    "img": "HOR-005.png"
+  },
+  {
+    "sheet": "Horno",
+    "code": "HOR-006",
+    "name": "Horno Freidora De Aire Digital Oster 42 L Gris TSSTTV42FDDAFNS-053",
+    "brand": "Oster",
+    "specs": "Horno eléctrico de mesa con función de freidora de aire integrada y una gran capacidad de 42 litros útiles de volumen interno. Está equipado con un panel digital con pantalla y botones, control de temperatura ajustable y temporizador de hasta 60 minutos aproximadamente. Cuenta con una potencia de 1700 W y múltiples funciones de cocción: freír con aire, hornear, asar, tostar y convección con varias programaciones. Su diseño destaca por una puerta de vidrio estilo francés (doble), luz interna y un interior antiadherente con múltiples posiciones de rejilla. Está construido en acero inoxidable y componentes metálicos, operando a un voltaje/frecuencia de 220 V ~ 60 Hz. Incluye rejilla para hornear, bandeja para migas, bandeja de malla para freír con aire y bandeja para hornear. Dimensiones: 32.25 cm de alto, 49.5 cm de ancho y 55.19 cm de profundidad. Peso: 9.1 kg.",
+    "price": 1400.0,
+    "img": "HOR-006.png"
+  },
+  {
+    "sheet": "cocina",
+    "code": "COC-001",
+    "name": "Cocina Dako magister 5H style vetro - 300001291",
+    "brand": "Dako",
+    "specs": "Cocina de pie de 5 hornallas de fácil limpieza equipada con parrillas individuales de hierro fundido y perillas removibles. Dispone de quemadores de alta potencia que incluyen uno de triple llama de 3,3kW, uno familiar de 2,0kW y dos de 1,7kW. Su horno tiene una gran capacidad de 100 litros, función Grill, iluminación interna y puerta con doble vidrio para mayor aislamiento. Dimensiones: 94.1 x 76.0 x 63.8 cm.",
+    "price": 7700.0,
+    "img": "COC-001.png"
+  },
+  {
+    "sheet": "cocina",
+    "code": "COC-002",
+    "name": "Cocina electrolux 5h mesa inox con doble horno FE5DC",
+    "brand": "Electrolux",
+    "specs": "Cocina de pie con mesa de acero inoxidable (inox) y 5 hornallas (5h). Destaca por su sistema de doble horno independiente que permite cocinar dos recetas diferentes al mismo tiempo con total comodidad. Su diseño moderno incluye un panel frontal con perillas de control y puertas con amplios visores de vidrio para un monitoreo preciso.",
+    "price": 6600.0,
+    "img": "COC-002.png"
+  },
+  {
+    "sheet": "cocina",
+    "code": "COC-003",
+    "name": "Cocina a gas 5h inox Kernig Artemisa Elite Con grill y spiedo (Modelo: KRN-F9H50G2-HI/2)",
+    "brand": "Kernig",
+    "specs": "Cocina a gas de 5 hornallas con mesa de acero inoxidable resistente, que incluye 1 quemador doble, 1 triple y 3 simples, además de una plancha protectora. Cuenta con encendido eléctrico total, timer integrado y perillas de control preciso. El horno dispone de control de temperatura exacto, iluminación interna, grill a gas y espiedero para rotisería, acompañado de una bandeja de alta resistencia. Es compatible con gas licuado (GN/GLP) e incluye kit de conversión. No tiene autolimpieza. Dimensiones: 84 x 90 x 60 cm.",
+    "price": 5100.0,
+    "img": "COC-003.png"
+  },
+  {
+    "sheet": "cocina",
+    "code": "COC-004",
+    "name": "Cocina Dako Diplomata 5H Negra + Extractora de Cocina Electrolux (Combo)",
+    "brand": "Dako",
+    "specs": "Combo promocional que incluye una cocina de pie de 5 hornallas con mesa de vidrio templado, equipada con un quemador de triple llama potente y parrillas de hierro fundido con 8 puntos de apoyo estables. Su horno de 100 litros de capacidad cuenta con grill y dorador eléctrico, temporizador digital para control de tiempo, puerta de doble vidrio aislante, luz interior integrada y encendido eléctrico automático. El paquete viene acompañado de una extractora de cocina marca Electrolux.",
+    "price": 7999.0,
+    "img": "COC-004.png"
+  },
+  {
+    "sheet": "cocina",
+    "code": "EXT-001",
+    "name": "Extractor de pared convencional 60cm DUL63CC55 Bosch",
+    "brand": "Bosch",
+    "specs": "Campana horizontal y convencional de diseño telescópico de 60 cm de ancho, ideal para colocar bajo muebles de cocina o en la pared. Construida en acero inoxidable, ofrece una potencia total de 146 W (motor de 138 W y lámparas LED de 8 W) con una capacidad máxima de extracción de 350 m³/h distribuida en 3 potencias con control mecánico. Su nivel sonoro en la potencia máxima es de 72 dB. Incluye filtros antigrasa de aluminio multicapa aptos para lavavajillas y una válvula antirretorno. Opera a un voltaje de 220-240 V y frecuencia de 50 Hz. Dimensiones: 15 x 60 x 48.2 cm.",
+    "price": 2999.0,
+    "img": "EXT-001.png"
+  },
+  {
+    "sheet": "cocina",
+    "code": "EXT-002",
+    "name": "Extractor/depurador negro 60cm ciarra (Modelo: CBCB6903D-B)",
+    "brand": "CIARRA",
+    "specs": "Extractor y depurador de cocina con diseño ultrafino y compacto en color negro, ideal para instalación bajo mueble o pared. Cuenta con 3 velocidades de potencia mecánica, ofreciendo una capacidad de extracción de hasta 220 m³/h con un bajo nivel de ruido de máximo 61 dB. Admite modos de ventilación por recirculación (compatible con filtro de carbón activo CBCF009) o extracción externa mediante un tubo de aluminio de Ø 120 mm. Incorpora iluminación LED de bajo consumo de 1.5 W. Dimensiones: 8.5 x 59.6 x 44 cm, con un peso aproximado de 3.800 gr. 9",
+    "price": 1200.0,
+    "img": "EXT-002.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-001",
+    "name": "Televisor Hometech de 55 pulg UHD 4K Tizen 8.0",
+    "brand": "Hometech",
+    "specs": "mart TV de 55 pulgadas con pantalla UHD 4K, diseño sin bordes (Frameless) y sistema operativo Tizen 8.0 impulsado por un procesador Quad-Core. Ofrece acceso directo a aplicaciones de streaming como Netflix, YouTube, Prime Video y Disney+. Cuenta con conectividad Wi-Fi de doble banda, Bluetooth 5.0, 3 puertos HDMI, 2 puertos USB aptos para reproducción multimedia y salida óptica para audio digital externo. Incluye sonido estéreo integrado y es compatible con soportes de pared VESA de 200 × 200 mm.",
+    "price": 3700.0,
+    "img": "TV-001.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-002",
+    "name": "Televisor Sony BRAVIA 2 II 55\" 4K Ultra HD Smart TV Google TV",
+    "brand": "Sony",
+    "specs": "Smart TV de 55 pulgadas con resolución 4K Ultra HD, procesador 4K X1™ y tecnología HDR para ofrecer imágenes con mayor detalle, contraste y colores más realistas. Cuenta con sistema Google TV, acceso a aplicaciones de entretenimiento, Chromecast integrado y compatibilidad con Apple AirPlay y HomeKit. Incluye conexión Wi-Fi 6E, Bluetooth 5.3, 4 entradas HDMI, 2 puertos USB, sonido Dolby Atmos, DTS, altavoces estéreo de 20 W y compatibilidad con montaje VESA 300 × 300 mm. Diseñado con marco delgado y acabado elegante en color negro.",
+    "price": 4999.0,
+    "img": "TV-002.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-003",
+    "name": "Smart TV Sony BRAVIA 3 II 55\" 4K Ultra HD HDR (Modelo 2025)",
+    "brand": "Sony",
+    "specs": "Televisor inteligente de 55 pulgadas con panel LCD de retroiluminación LED directo, resolución 4K (3840 x 2160) y tasa de refresco de 60 Hz. Está equipado con el Procesador 4K X1™, tecnología de mejora de color Live Colour™ y compatibilidad con formatos HDR10 y HLG. Su sistema operativo es Google TV con 16 GB de almacenamiento interno, cuenta con control por voz, Chromecast y Apple AirPlay integrados. En el apartado de conectividad e interfaz, incluye Wi-Fi 6E, Bluetooth 5.3, 4 entradas HDMI y 2 puertos USB, complementado con un sistema de audio de 20 W compatible con Dolby Atmos y tecnologías DTS.",
+    "price": 5200.0,
+    "img": "TV-003.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-004",
+    "name": "Tv Samsung 50 Qled 4K UHD smart tv (Modelo: QN50Q7FAAGXZS)",
+    "brand": "Samsung",
+    "specs": "Televisor inteligente de 50 pulgadas con pantalla QLED de resolución 4K UHD (3840 x 2160) y una frecuencia de actualización de 60 Hz. Equipado con el procesador Quantum 4K con IA y compatibilidad con Quantum HDR y HDR10+, integra tecnologías avanzadas de imagen como Mega Contrast, Supreme UHD Dimming y Motion Xcelerator para una experiencia visual superior. Su sistema de audio ofrece 20W de potencia en 2 canales con tecnologías OTS Lite y Q-Symphony. Opera bajo el sistema Tizen Smart TV, permitiendo funciones como control por voz mediante Bixby, SmartThings, Screen mirroring, AirPlay y Multi View, además de incluir conectividad inalámbrica WiFi 5 y Bluetooth 5.3 junto con 3 entradas HDMI y 1 puerto USB.",
+    "price": 5700.0,
+    "img": "TV-004.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-005",
+    "name": "Televisor Skyworth 32 Qled Google Tv (Modelo: 32E6600H)",
+    "brand": "Skyworth",
+    "specs": "Televisor inteligente de 32 pulgadas con un diseño Frameless de bordes delgados y pantalla LED con resolución HD Ready (1366 × 768) a 60 Hz de tasa de refresco. Incorpora el procesador de imágenes Trochilus Extreme 2.0, compatibilidad con contenidos HDR10 y HLG, y soporte para tecnologías de sonido Dolby Audio y Dolby Digital Plus. Funciona bajo el sistema operativo Google TV con 8 GB de almacenamiento flash y 1.5 GB de memoria RAM, integrando además Chromecast y control por voz. En cuanto a conectividad, posee Wi-Fi de doble banda, Bluetooth 5.1, puerto LAN, 2 entradas HDMI y 2 puertos USB.",
+    "price": 1500.0,
+    "img": "TV-005.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-006",
+    "name": "Tv Hisense 43 Full HD Vidaa (Modelo: 43A4NV)",
+    "brand": "Hisense",
+    "specs": "Televisor inteligente de 43 pulgadas con pantalla plana LED/LCD de resolución Full HD (1920×1080) y una tasa de refresco de 60 Hz. Cuenta con procesador Quad Core, tecnología Natural Color Enhancer para optimizar los tonos y compatibilidad con contenidos HDR. Opera bajo el sistema operativo inteligente VIDAA, que ofrece una interfaz interactiva para el acceso a aplicaciones. Su sistema de sonido envolvente destaca por incorporar Dolby Audio y DTS Virtual:X. En cuanto a su conectividad física e inalámbrica, dispone de Wi-Fi de doble banda, Bluetooth 5.0, puerto Ethernet, entrada compuesta, RF, 2 entradas HDMI (una con soporte eARC) y puertos USB.",
+    "price": 3500.0,
+    "img": "TV-006.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-007",
+    "name": "hisense tv 43q6n google tv qled (Modelo: 43Q6N)",
+    "brand": "Hisense",
+    "specs": "Televisor Smart TV de 43 pulgadas con tecnología QLED y resolución Ultra HD 4K, diseñado para brindar imágenes con gran nivel de detalle y colores vivos. Equipado con la plataforma Google TV, ofrece acceso sencillo a aplicaciones de streaming, recomendaciones personalizadas para la familia y control por voz a través de Google Assistant.",
+    "price": 3799.0,
+    "img": "TV-007.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-008",
+    "name": "Televisor LG 65\" LED 4K UHD Smart TV WebOs 25 (Modelo: 65UA7300PSB)",
+    "brand": "LG",
+    "specs": "Smart TV de 65 pulgadas con panel LED, retroiluminación directa y resolución 4K UHD (3840 x 2160). Impulsado por el procesador α7 AI 4K Gen8, ofrece escalado inteligente, mapeo dinámico de tonos, soporte para HDR10, HLG y FILMMAKER MODE™, además de 10 modos de imagen con calibración automática. Incorpora sistema operativo WebOS 25 con AI Chatbot, compatibilidad con Google Cast y Apple AirPlay, y un sistema de sonido de 20 W con AI Sound Pro (simulación 9.1.2 canales) y Clear Voice Pro. Incluye funciones para gaming como VRR y ALLM, así como conectividad completa con 3 puertos HDMI (incluye eARC), 2 USB, Bluetooth y Ethernet.",
+    "price": 6099.0,
+    "img": "TV-008.png"
+  },
+  {
+    "sheet": "Televisiones",
+    "code": "TV-009",
+    "name": "Televisor JVC 70\" QLED PRO 4K UHD Google TV (Modelo: LT-70KM858)",
+    "brand": "JVC",
+    "specs": "Smart TV de 70 pulgadas con tecnología QLED PRO, resolución 4K UHD (3840 x 2160), diseño Borderless y gama de colores ampliada (Wide Color Gamut). Impulsado por un procesador RTK2875 con 2 GB de RAM y 16 GB de almacenamiento interno, cuenta con la plataforma Google TV con control por voz. Ofrece una tasa de refresco escalada a 120 Hz, tecnología MEMC, compatibilidad con Dolby Vision®, HDR10, HLG y un Modo de Juego Avanzado con ALLM, VRR y eARC. Incorpora sonido Dolby Atmos® con altavoces de 2 x 12 W, sintonizador triple (ATSC, DVB-T, ISDB) y amplia conectividad: 3 puertos HDMI 2.1, USB 3.0, USB 2.0, Ethernet, Wi-Fi 5, Bluetooth 5.0, SPDIF óptico y entrada RF. Incluye soporte de patas Silver Black y cable de alimentación.",
+    "price": 8.4,
+    "img": "TV-009.png"
+  },
+  {
+    "sheet": "Lavadoras",
+    "code": "LAV-001",
+    "name": "Lavadora carga superior 13kg Smart Inverter Blanca (Modelo: WT13WSBP)",
+    "brand": "LG",
+    "specs": "Lavadora de carga superior en color blanco con capacidad de 13 kg, equipada con un motor de tecnología Smart Inverter de alta eficiencia. Incorpora el sistema Smart Motion que genera tres movimientos optimizados para el cuidado de diferentes tipos de prendas, junto con el sistema de lavado mejorado TurboDrum, donde el tambor y el pulsador giran en direcciones opuestas para crear fuertes corrientes de agua en 3D. Cuenta con función de Limpieza de Tambor para eliminar olores y acumulación de suciedad en la tina, un Filtro de Pelusas Inteligente de diseño circular de fácil acceso y el sistema de diagnóstico inteligente Smart Diagnosis. Sus dimensiones son 96 cm de alto, 59 cm de ancho y 60.6 cm de profundidad.",
+    "price": 4600.0,
+    "img": "LAV-001.png"
+  },
+  {
+    "sheet": "Lavadoras",
+    "code": "LAV-002",
+    "name": "Lavadora HYUNDAI de Carga Frontal 10Kg",
+    "brand": "Hyundai",
+    "specs": "Lavadora de carga frontal con capacidad de 10 kg, diseñada en un elegante color Black Inox. Cuenta con un motor Inverter de alta eficiencia, ofrece una velocidad de centrifugado de hasta 1.400 RPM y dispone de un sistema de doble entrada de agua para optimizar los ciclos. Incorpora tecnología coreana, sistema antibacterial y un tambor diamantado, brindando versatilidad a través de sus 16 programas de lavado configurados para el cuidado y la limpieza profunda de todo tipo de prendas.",
+    "price": 4999.0,
+    "img": "LAV-002.png"
+  },
+  {
+    "sheet": "Lavadoras",
+    "code": "LAV-003",
+    "name": "Lavadora Panasonic Titanium 17 Kg. (Modelo: NA-F170H7TRZ)",
+    "brand": "Panasonic",
+    "specs": "Lavadora de carga superior en color gris (Titanium) con capacidad de 17 kg, optimizada con la tecnología EcoNavi que detecta automáticamente la carga y la temperatura del agua para regular el consumo. Cuenta con el sistema ActiveFoam para generar espuma densa de limpieza profunda, el modo experto en manchas y flujos de agua uniformes mediante Dancing Water System (DWS). Incorpora el tambor Sazanami diseñado para el cuidado textil, autolimpieza automática del tambor (Home Dry Care), sistema de reutilización de agua de enjuague y un filtro de pelusas grande. Dispone de 8 programas de lavado, temporizador programable y apagado automático, con unas dimensiones de 106 cm de alto, 64 cm de ancho y 69 cm de largo.",
+    "price": 5500.0,
+    "img": "LAV-003.png"
+  },
+  {
+    "sheet": "Lavadoras",
+    "code": "LAV-004",
+    "name": "Lavadora LG Carga Superior Blanco 9 Kg (Modelo: WT9WL)",
+    "brand": "LG",
+    "specs": "Lavadora de carga superior en color blanco con capacidad de 9 kg, ideal para un lavado eficiente y rápido. Incorpora una tecnología de lavado rápido que completa un ciclo en solo 24 minutos, además de un tambor de acero inoxidable de alta durabilidad y función de bloqueo de seguridad para niños. Su diseño moderno y compacto se adapta fácilmente a espacios reducidos, registrando unas dimensiones de 90 cm de alto, 52 cm de ancho, 53 cm de profundidad y un peso aproximado de 32 kg.",
+    "price": 2999.0,
+    "img": "LAV-004.png"
+  },
+  {
+    "sheet": "Lavadoras",
+    "code": "LAV-005",
+    "name": "Lavadora carga superior LS14Q 14Kg Agua Fría/Caliente Gris Electrolux",
+    "brand": "Electrolux",
+    "specs": "Lavadora de carga superior en color gris con capacidad de 14 kg y sistema de lavado por agitador. Cuenta con la tecnología Perfect Care, que optimiza el consumo ahorrando hasta 40 litros de agua por lavado y reduce la decoloración y el desgaste de los tejidos. Incorpora una función de autocalentamiento automático de agua sin necesidad de calefón externo, el sistema de dosificación autolimpiante Jet&Clean que diluye por completo el jabón y suavizante, y un panel digital con display Time Control para gestionar la duración de los ciclos. Ofrece 10 programas de lavado (incluyendo el programa exclusivo para edredón y ciclos rápidos), función de reutilización de agua, saltar etapas y un ultra filtro atrapa pelusas. Sus dimensiones son 105.2 cm de alto, 66.2 cm de ancho y 72.4 cm de profundidad.",
+    "price": 5750.0,
+    "img": "LAV-005.png"
+  },
+  {
+    "sheet": "Lavadoras",
+    "code": "LAV-006",
+    "name": "Lavadora 9kg color Blanca Samsung (Modelo: WA90H4400SW)",
+    "brand": "Samsung",
+    "specs": "Lavadora de carga superior en color gris con capacidad de 14 kg y sistema de lavado por agitador. Cuenta con la tecnología Perfect Care, que optimiza el consumo ahorrando hasta 40 litros de agua por lavado y reduce la decoloración y el desgaste de los tejidos. Incorpora una función de autocalentamiento automático de agua sin necesidad de calefón externo, el sistema de dosificación autolimpiante Jet&Clean que diluye por completo el jabón y suavizante, y un panel digital con display Time Control para gestionar la duración de los ciclos. Ofrece 10 programas de lavado (incluyendo el programa exclusivo para edredón y ciclos rápidos), función de reutilización de agua, saltar etapas y un ultra filtro atrapa pelusas. Sus dimensiones son 105.2 cm de alto, 66.2 cm de ancho y 72.4 cm de profundidad.",
+    "price": 3300.0,
+    "img": "LAV-006.png"
+  },
+  {
+    "sheet": "Microondas",
+    "code": "MIC-001",
+    "name": "Microondas digital Midea 29L negro (Modelo: MMOP03OAE-MPCBK)",
+    "brand": "Midea",
+    "specs": "Horno de microondas digital con una gran capacidad de 29 litros y diseño elegante en color negro. Cuenta con 11 niveles de potencia para ajustar la temperatura ideal de los alimentos e incorpora la tecnología Keep Warm, diseñada para mantener el calor de los platos de forma constante y sin sobrecalentamientos hasta el momento de ser servidos.",
+    "price": 1199.0,
+    "img": "MIC-001.png"
+  },
+  {
+    "sheet": "Microondas",
+    "code": "MIC-002",
+    "name": "Microondas Electrolux Eléctrico 31 Litros (Modelo: EMDY31S5MXM)",
+    "brand": "Electrolux",
+    "specs": "Horno de microondas con una gran capacidad de 31 litros y un diseño elegante que destaca por su puerta espejada. Cuenta con 4 funciones preprogramadas de preparación (derretir, deshidratar, cocción delicada y cocción rápida), función Mute para un funcionamiento silencioso y un sistema de descongelamiento asistido que avisa el momento exacto para girar o mezclar los alimentos. También incorpora una función específica para fermentar, la función Esenciales (diseñada para mantener caliente la comida y eliminar olores), y un sistema de Limpieza Fácil que simplifica la remoción de manchas y salpicaduras en el interior.",
+    "price": 1199.0,
+    "img": "MIC-002.png"
+  },
+  {
+    "sheet": "Microondas",
+    "code": "MIC-003",
+    "name": "Microondas 33 litros Grill teflonado Plateado Hitech (Modelo: EG933ECO)",
+    "brand": "Hitech",
+    "specs": "Horno de microondas con grill y una gran capacidad de 33 litros, acabado en color plateado con interior teflonado. Cuenta con un panel digital que ofrece funciones como cocinado con microondas, grill y cocción combinada, además de la opción Express para comienzo rápido, descongelado por vegetales, por tiempo o por peso. Destaca por su Función Memoria, capaz de almacenar hasta tres procedimientos de dos tareas cada uno configurando tiempos y niveles de potencia personalizados. Dispone de temporizador, reloj, bloqueo de seguridad para niños desde el botón detener/cancelar y registra unas medidas de 51.3 x 42.5 x 30.7 cm, operando a un voltaje de 230V con una potencia de salida nominal de 1100W.",
+    "price": 1129.0,
+    "img": "MIC-003.png"
+  },
+  {
+    "sheet": "Microondas",
+    "code": "MIC-004",
+    "name": "Microondas blanco 20 litros (Modelo: BOGM7201G)",
+    "brand": "Oster",
+    "specs": "Horno de microondas con capacidad de 20 litros y diseño compacto en color blanco. Cuenta con un panel táctil digital con display, ofrece una potencia de 700 W y dispone de 10 niveles de cocción para calentar y preparar alimentos de manera rápida y uniforme. Incorpora funciones prácticas como descongelado por peso o tiempo, reloj, temporizador, programas automáticos especializados (vegetales congelados, bebidas, papas, pizza, plato de comida) y función de memoria.",
+    "price": 999.0,
+    "img": "MIC-004.png"
+  },
+  {
+    "sheet": "Microondas",
+    "code": "MIC-005",
+    "name": "Microondas 33 litros Grill teflonado Plateado Hitech (Modelo: EG933ECO)",
+    "brand": "Hitech",
+    "specs": "Horno de microondas con grill y una gran capacidad de 33 litros, acabado en color plateado con un interior teflonado. Dispone de un panel digital que incluye funciones de puesta en hora del reloj, temporizador de cocina, cocinado con microondas, cocinado con grill y cocción combinada (microondas + grill). Cuenta con la opción Express para comienzo rápido, descongelado de vegetales, descongelado por tiempo y por peso. Destaca por su Función Memoria, capaz de almacenar hasta tres procedimientos independientes de hasta dos tareas cada uno, configurando el tiempo y nivel de potencia. Incorpora un sistema de bloqueo de seguridad para niños que se activa desde el botón detener/cancelar y registra unas medidas de 51.3 x 42.5 x 30.7 cm, operando con un voltaje de 230V y una potencia de salida nominal de 1100W.",
+    "price": 1229.0,
+    "img": "MIC-005.png"
+  },
+  {
+    "sheet": "Microondas",
+    "code": "MIC-006",
+    "name": "Microondas Neochef Inverter 25 Litros MS2536GIS LG",
+    "brand": "LG",
+    "specs": "Microondas de 25 litros con tecnología Smart Inverter para una cocción y descongelado rápido y uniforme. Cuenta con potencia de 1000W (máxima de 1200W), panel táctil con pantalla LED y múltiples funciones como freír con menos grasa, preparar yogurt, mantener caliente, parrilla y menú gourmet. Incluye interior antibacterial de fácil limpieza, luz LED interna de alta visibilidad, base hexagonal estable de 6 puntos, reloj, temporizador, bloqueo para niños y ahorro de energía Eco-On. Dimensiones: 27.2 x 47.6 x 36.9 cm.",
+    "price": 2599.0,
+    "img": "MIC-006.png"
+  },
+  {
+    "sheet": "Consolas",
+    "code": "TEC-001",
+    "name": "PS5 HW SLIM STANDARD BUNDLE",
+    "brand": "Sony",
+    "specs": "Consola PlayStation 5 en su versión Slim estándar (con lector de discos). El paquete tipo \"Bundle\" incluye juegos destacados visibles en la caja (Returnal y Ratchet & Clank: Una dimensión aparte). Ofrece almacenamiento SSD de ultra alta velocidad para tiempos de carga mínimos, soporte para resolución 4K, tecnología HDR para colores más vivos y un rendimiento gráfico de última generación, acompañado por el control inalámbrico DualSense.",
+    "price": 7199.0,
+    "img": "TEC-001.png"
+  },
+  {
+    "sheet": "Consolas",
+    "code": "TEC-002",
+    "name": "Ps5 Sony Digital HW 2115 Latam BNDL 2 DGT LAT CFI-2115",
+    "brand": "Sony",
+    "specs": "Consola PlayStation 5 en su edición digital (sin lector de discos) para el mercado latinoamericano. Este paquete tipo \"Bundle\" incluye la consola con diseño estilizado, soporte para resolución 8K y 4K HDR, un control inalámbrico DualSense y contenido digital descargable. Ofrece almacenamiento SSD de ultra alta velocidad y audio 3D para una experiencia de juego inmersiva de última generación.",
+    "price": 6149.08,
+    "img": "TEC-002.png"
+  },
+  {
+    "sheet": "Consolas",
+    "code": "TEC-003",
+    "name": "Mando Inalámbrico PS5 DualSense Blanco",
+    "brand": "Sony",
+    "specs": "Control inalámbrico oficial para PlayStation 5 en color blanco. Cuenta con retroalimentación háptica avanzada, gatillos adaptativos dinámicos que simulan la resistencia de las acciones dentro del juego, un micrófono integrado para comunicación directa y el botón \"Create\" para capturar contenido. Su diseño ergonómico clásico mantiene una base cómoda y estilizada para largas sesiones de juego.",
+    "price": 799.0,
+    "img": "TEC-003.png"
+  },
+  {
+    "sheet": "Consolas",
+    "code": "TEC-004",
+    "name": "Consola NINTENDO Switch 1.1 Neon + Juego Super Mario Bros. Wonder",
+    "brand": "Nintendo",
+    "specs": "Consola Nintendo Switch Modelo 1.1 con controles Joy-Con en colores azul y rojo neón. Este paquete incluye el juego físico o digital \"Super Mario Bros. Wonder\". El sistema híbrido permite jugar tanto en modo televisor al colocar la consola en su base (dock) como en modo portátil o semiportátil utilizando su pantalla integrada y controles desacoplables.",
+    "price": 4999.0,
+    "img": "TEC-004.png"
+  },
+  {
+    "sheet": "Consolas",
+    "code": "TEC-005",
+    "name": "Consola Nintendo Switch 2 Rojo / Azul + Juego Mario Kart World",
+    "brand": "Nintendo",
+    "specs": "Consola de videojuegos de última generación con pantalla de 7.9 pulgadas. Este paquete incluye los controles en colores rojo y azul, junto con la descarga del juego completo Mario Kart World. Su diseño modular e híbrido mantiene la versatilidad para jugar tanto en modo portátil como conectada al televisor mediante su base correspondiente.",
+    "price": 8129.0,
+    "img": "TEC-005.png"
+  },
+  {
+    "sheet": "Consolas",
+    "code": "TEC-006",
+    "name": "Mando Joy-Con de Nintendo Switch color Morado Neón/Naranja Neón",
+    "brand": "Nintendo",
+    "specs": "Set de controles inalámbricos Joy-Con oficiales para la consola Nintendo Switch, presentados en una combinación de colores morado neón (izquierdo) y naranja neón (derecho). Incluyen sus respectivas correas de sujeción para la muñeca. Cuentan con sensores de movimiento, giroscopio, acelerómetro y la tecnología de vibración HD de alta precisión, permitiendo utilizarlos de forma independiente en cada mano o juntos como un solo mando de juego.",
+    "price": 999.0,
+    "img": "TEC-006.png"
+  }
+]
